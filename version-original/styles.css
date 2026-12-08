@@ -1,0 +1,66 @@
+:root {
+  color-scheme: light;
+  --tinta: #231b38;
+  --morado: #5c38bd;
+  --fondo: #f7f4fb;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--fondo); color: var(--tinta); font: 16px/1.55 Arial, sans-serif; }
+a { color: inherit; }
+.marco { width: min(1120px, calc(100% - 40px)); margin-inline: auto; }
+header { background: #fff; border-bottom: 1px solid #e8e1f1; }
+.barra { display: flex; justify-content: space-between; align-items: center; min-height: 62px; }
+.barra a { text-decoration: none; font-weight: bold; }
+.marca { font-size: 24px; letter-spacing: -1px; }
+.marca span, h1 span { color: var(--morado); }
+.portada {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr;
+  align-items: center;
+  overflow: hidden;
+  min-height: 280px;
+  margin-block: 28px 31px;
+  border-radius: 22px;
+  background: #e9defa;
+}
+.portada > div:first-child { padding: 24px 34px; }
+h1, h2, h3, p { margin: 0; }
+h1 { font-size: clamp(34px, 5.5vw, 58px); letter-spacing: -.055em; line-height: .99; }
+.portada p { max-width: 39ch; margin: 14px 0 17px; }
+.boton { display: inline-block; padding: 8px 15px; border-radius: 8px; background: var(--morado); color: white; text-decoration: none; font-weight: bold; }
+.figura { background-size: contain; background-repeat: no-repeat; background-position: center; }
+.arte-portada { width: min(100%, 302px); aspect-ratio: 1; justify-self: center; background-image: url("imagenes/spiderman.png"); }
+.spiderman { background-color: #d9ccf5; background-image: url("imagenes/spiderman.png"); }
+.batman { background-color: #c9e5f6; background-image: url("imagenes/batman.png"); }
+.pikachu { background-color: #ffe2ca; background-image: url("imagenes/pikachu.png"); }
+.vader { background-color: #e3d7f6; background-image: url("imagenes/vader.png"); }
+.cabecera-catalogo { display: flex; justify-content: space-between; align-items: end; gap: 12px; margin-bottom: 13px; }
+h2 { font-size: clamp(23px, 3.5vw, 31px); line-height: 1.15; letter-spacing: -.035em; }
+#resultado { color: #625574; margin-top: 4px; }
+label { font-size: 13px; font-weight: bold; }
+select { display: block; padding: 7px 9px; border: 1px solid #c9bada; border-radius: 7px; background: white; color: var(--tinta); font: inherit; }
+.cuadricula { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 15px; }
+.producto { overflow: hidden; border: 1px solid #e8e0ef; border-radius: 14px; background: white; }
+.producto .figura { aspect-ratio: 1; }
+.datos { padding: 12px 14px 15px; }
+.coleccion { font-size: 13px; color: #624b81; }
+h3 { line-height: 1.2; font-size: 21px; }
+.precio { margin-block: 5px; font-weight: bold; }
+.estado { width: max-content; padding: 2px 9px; border-radius: 15px; background: #e3f5e9; color: #20583b; font-size: 13px; }
+.agotado { background: #f7e5e9; color: #85394e; }
+footer { margin-top: 26px; padding: 16px 0; border-top: 1px solid #e8e1f1; color: #625574; font-size: 13px; }
+
+@media (max-width: 700px) {
+  .marco { width: calc(100% - 28px); }
+  .portada { grid-template-columns: 1fr 1fr; min-height: 0; }
+  .portada > div:first-child { padding: 19px; }
+  .cuadricula { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 450px) {
+  .portada { grid-template-columns: 1fr; }
+  .arte-portada { width: min(210px, 100%); }
+  .cabecera-catalogo { flex-wrap: wrap; }
+}
+

@@ -1,0 +1,16 @@
+EVIDENCIA DE GENERACIÓN DINÁMICA
+Prueba automatizada de app.js con un DOM simulado.
+
+Todas las figuras | 4 figuras
+- Marvel Spider-Man $18.00 Disponible
+- DC Comics Batman $20.00 Agotado
+- Pokémon Pikachu $17.00 Disponible
+- Star Wars Darth Vader $22.00 Disponible
+
+Solo disponibles | 3 figuras
+- Marvel Spider-Man $18.00 Disponible
+- Pokémon Pikachu $17.00 Disponible
+- Star Wars Darth Vader $22.00 Disponible
+
+Agregar un objeto disponible genera otra tarjeta al volver a mostrar la lista.
+Un arreglo vacío limpia la lista y muestra el mensaje esperado.

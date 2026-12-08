@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Edwin Pop | Catálogo de figuras</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="marco barra">
+      <a class="marca" href="./index.html">Edwin<span>Pop</span></a>
+      <a href="#catalogo">Ver catálogo</a>
+    </div>
+  </header>
+  <main class="marco">
+    <section class="portada" aria-labelledby="titulo">
+      <div>
+        <h1 id="titulo">Tus personajes<br>en versión Pop<span>.</span></h1>
+        <p>Un catálogo de figuras Funko Pop para fans de los cómics, Pokémon y Star Wars.</p>
+        <a class="boton" href="#catalogo">Explorar figuras ↓</a>
+      </div>
+      <div class="figura arte-portada" role="img" aria-label="Figura Pop! de Spider-Man"></div>
+    </section>
+    <section id="catalogo" aria-labelledby="titulo-catalogo">
+      <div class="cabecera-catalogo">
+        <div>
+          <h2 id="titulo-catalogo">Catálogo de figuras</h2>
+          <p id="resultado" role="status"></p>
+        </div>
+        <label>Disponibilidad
+          <select id="filtro">
+            <option value="todas">Todas las figuras</option>
+            <option value="disponibles">Solo disponibles</option>
+          </select>
+        </label>
+      </div>
+      <div id="productos" class="cuadricula"></div>
+      <noscript>Activa JavaScript para ver las figuras del catálogo.</noscript>
+    </section>
+  </main>
+  <footer class="marco">Edwin Pop · Catálogo de muestra. Precios y existencias de ejemplo. Imágenes de Funko.</footer>
+</body>
+</html>
+
